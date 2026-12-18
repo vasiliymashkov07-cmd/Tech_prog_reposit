@@ -132,7 +132,6 @@ python -m lab_03-04-05.demo   # демонстрация семи паттерн
 Для тестов:
 
 ```bash
-python -m pip install -r lab_03-04-05/requirements-dev.txt
 python -B -m pytest -p no:cacheprovider -q lab_03-04-05/tests   # все тесты
 ```
 
